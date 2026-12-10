@@ -1,6 +1,6 @@
 {
   "name": "toran'o atex",
-  "version": "1.1.8",
+  "version": "1.1.9",
   "main": "main.js",
   "description": "Driver for toran'o atex sensor",
   "codecId": "001F",

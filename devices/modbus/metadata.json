@@ -1,6 +1,6 @@
 {
   "name": "modbus",
-  "version": "1.1.9",
+  "version": "1.1.10",
   "main": "main.js",
   "description": "Driver for modbus sensor",
   "codecId": "0006",
