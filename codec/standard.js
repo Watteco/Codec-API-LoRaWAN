@@ -537,22 +537,24 @@ function decodeNumber(bytes, startIndex, type) {
             size = 2; break;
         case 0x0a: case 0x1a: case 0x22: case 0x2a: 
             size = 3; break;
-        case 0x0b: case 0x1b: case 0x23: case 0x2b: 
+        case 0x0b: case 0x1b: case 0x23: case 0x2b: case 0x39:
             size = 4; break;
         case 0x0c: 
             size = 5; break;
         case 0x0d: case 0x25: 
             size = 6; break;
-        case 0x39:
-            return Bytes2Float32(bytes[startIndex]*256*256*256 + bytes[startIndex+1]*256*256 + bytes[startIndex+2]*256 + bytes[startIndex+3]);
         default:
             throw new Error("Unsupported number type: " + type);
     }
+
+    if (startIndex + size > bytes.length) throw new ValidationError("bad payload2");
 
     // Read bytes
     for(let i = 0; i < size; i++) {
         value = (value << 8) | bytes[startIndex + i];
     }
+
+    if (type === 0x39) return Bytes2Float32(value);
 
     // Handle signed integers
     if(type >= 0x28 && type <= 0x2b) {
