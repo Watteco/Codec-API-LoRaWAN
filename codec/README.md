@@ -31,6 +31,12 @@ On récupère le payload qu'on envoie dans `brUncompress` puis on récupère les
 
 L'ensemble des opérations se font dans des *try catch* afin de ne pas faire planter le programme en cas d'erreur, mais de récupérer l'erreur et la retourner dans le champ *error* de la spécification.
 
+### Horodatage des uplinks
+
+Le codec utilise `input.recvTime` comme heure de réception de l’uplink et la convertit au format ISO 8601 en UTC. Si la plateforme ne fournit pas cette date ou si le codec ne peut pas l’interpréter, il utilise l’heure d’exécution du décodeur. Cette heure sert d’approximation de l’heure de réception lorsque la plateforme décode l’uplink dès son arrivée.
+
+Pour les tests et les rejeux, fournissez un `recvTime` fixe, par exemple `"2026-09-28T15:00:00Z"`, afin d’obtenir les mêmes horodatages à chaque décodage.
+
 ## decodeUplink 
 
 La fonction qui se trouve dans le fichier spécifique au capteur.  

@@ -48,7 +48,10 @@ The `input` object is built like this:
 
 `bytes` is a byte array (or hex string) containing the Applicative layer of the frame to decode.  
 `fPort` is the decimal value of the sender port.  
-`recvTime` is the time in a string of the ISO 8601 date format.
+
+`recvTime` is the optional uplink reception timestamp. Pass the platform's reception time as an ISO 8601 string when available. If `recvTime` is missing or cannot be parsed, the codec uses the time it runs, which approximates the reception time when the platform decodes each uplink as it arrives.
+
+For tests and replays, pass a fixed `recvTime` such as `"2023-07-19T07:51:31.598Z"` to get consistent timestamps across runs.
 
 The `output` without errors is like this:  
 
@@ -361,7 +364,10 @@ L'objet `input` est construit comme ceci:
 
 `bytes` est un tableau d'octets (ou une chaîne hexadécimale) contenant la couche applicative de la trame à décoder.  
 `fPort` est la valeur décimale du port de l'émetteur.  
-`recvTime` est l'heure sous forme de chaîne au format de date ISO 8601.
+
+`recvTime` est l’horodatage facultatif de réception de l’uplink. Si la plateforme fournit cette date, transmettez-la sous forme de chaîne ISO 8601. Si `recvTime` est absent ou illisible, le codec utilise l’heure d’exécution, qui donne une approximation de l’heure de réception lorsque la plateforme décode chaque uplink dès son arrivée.
+
+Pour les tests et les rejeux, fournissez un `recvTime` fixe comme `"2023-07-19T07:51:31.598Z"` pour obtenir les mêmes horodatages à chaque décodage.
 
 La sortie `output` sans erreurs ressemble à ceci :  
 
