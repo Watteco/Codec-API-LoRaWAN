@@ -941,6 +941,7 @@ function Decoder(bytes, port, TIC_Decode = null) {
                 if ((clustID===0x8006)&&(attID===0x0003)) decoded.data.stop_bit = bytes[i1];
                 if ((clustID === 0x000c ) && (attID === 0x0055)){
                     let attribute_type = bytes[i1-1]
+                    if (i1 + 4 > bytes.length) throw new ValidationError("bad payload2");
                     decoded.data.analog = Bytes2Float32(bytes[i1]*256*256*256+bytes[i1+1]*256*256+bytes[i1+2]*256+bytes[i1+3]);
                     const RPIndex = i1+4;
                     processAlarm(cmdID, clustID, attID, bytes, decoded, RPIndex, attribute_type, 1, "float", );

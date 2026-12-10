@@ -28,6 +28,30 @@ describe("Decode uplink", () => {
     });
 });
 
+describe("Analog Input reports", () => {
+    function decodeAnalogInput(valueHex) {
+        return driver.decodeUplink({
+            bytes: Buffer.from("310a000c005539" + valueHex, "hex"),
+            fPort: 125,
+            recvTime: "2026-09-28T15:00:00Z",
+        });
+    }
+
+    it.each([
+        ["4201e577", 32.47408676147461],
+        ["00000000", 0],
+    ])("decodes the complete value %s", (valueHex, expected) => {
+        expect(decodeAnalogInput(valueHex).data.analog).toBe(expected);
+    });
+
+    it.each(["", "42", "4201", "4201e5"])("rejects an incomplete value (%j)", (valueHex) => {
+        expect(decodeAnalogInput(valueHex)).toStrictEqual({
+            errors: "bad payload2",
+            warnings: [],
+        });
+    });
+});
+
 /*
 describe("Decode downlink", () => {
     examples.forEach((example) => {
