@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "name": "pulse sens'o",
+  "version": "1.1.9",
+  "description": "Driver for pulse sens'o sensor",
+  "entrypoint": "main.js",
+  "codecApi": {
+    "specification": "TS013",
+    "version": "1.0.0"
+  },
+  "source": {
+    "repository": "https://github.com/Watteco/Codec-API-LoRaWAN",
+    "commit": "dba2a8bb2fb4ce113739c55b1a4d3de47cbb3ccb",
+    "path": "devices/pulse_sens'o"
+  },
+  "artifacts": {
+    "examples.json": {
+      "sha256": "becdc0e51c25abcd3daec6493e5b9878db168126704ee81cc770a5ff2b716127",
+      "size": 9056
+    },
+    "main.js": {
+      "sha256": "392549c99d1528403202e525e025210fb756bd305973f7f6c55542ea13d532ab",
+      "size": 45711
+    },
+    "metadata.json": {
+      "sha256": "c90828d559d4400e046b8104786964b209221545e82076eca703eca3b0473236",
+      "size": 399
+    },
+    "pulse_senso-milesight-object-mapping.json": {
+      "sha256": "7444f8e3e47f78643285bdafbfcfa23d669b0ac5986848ea041827809398f112",
+      "size": 14511
+    },
+    "pulse_senso-multitechBacnet-definition.json": {
+      "sha256": "e457a34bb10a0f905199b7bf9d19a021c41ccba3d67d4033e7834f69b8c52f09",
+      "size": 1945
+    },
+    "pulsenso-multitechBacnet-definition.json": {
+      "sha256": "e2a9f21e0d4242843848ecf77b59d0cfbe81102d108a30988c4dbc9b16d9027d",
+      "size": 485
+    },
+    "uplink.schema.json": {
+      "sha256": "23151bb9c08ec563ada03d196f2e446c791596d8bbbe50e7056ae8ec9a5d08a5",
+      "size": 780
+    }
+  }
+}

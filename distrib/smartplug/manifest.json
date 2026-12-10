@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "name": "smartplug",
+  "version": "1.1.9",
+  "description": "Driver for smartplug sensor",
+  "entrypoint": "main.js",
+  "codecApi": {
+    "specification": "TS013",
+    "version": "1.0.0"
+  },
+  "source": {
+    "repository": "https://github.com/Watteco/Codec-API-LoRaWAN",
+    "commit": "dba2a8bb2fb4ce113739c55b1a4d3de47cbb3ccb",
+    "path": "devices/smartplug"
+  },
+  "artifacts": {
+    "examples.json": {
+      "sha256": "f92b5864eff85f955e78985f8d73c407fac75f48d0035dc58d23245a3f73f6a8",
+      "size": 10852
+    },
+    "main.js": {
+      "sha256": "1bc9c366e851d661e4f8a43fcb77d536d3aeddadca439be09e2f83ad7e58d377",
+      "size": 45181
+    },
+    "metadata.json": {
+      "sha256": "f4bbfac48e4e7e6ecf722e98a960fc4ef9cf2fbe9ca421f38438306a2c31c6e8",
+      "size": 393
+    },
+    "smartplug-milesight-object-mapping.json": {
+      "sha256": "927857e0c277f1354a2a439a96344965f1b8572e80545312c5a9a69ebbc61ee8",
+      "size": 16245
+    },
+    "smartplug-multitechBacnet-definition.json": {
+      "sha256": "1887a738b065003ea6db7e28f77856eafb9e5f59a9e49057e3ec37ebe6f02bf8",
+      "size": 2533
+    },
+    "uplink.schema.json": {
+      "sha256": "23151bb9c08ec563ada03d196f2e446c791596d8bbbe50e7056ae8ec9a5d08a5",
+      "size": 780
+    }
+  }
+}

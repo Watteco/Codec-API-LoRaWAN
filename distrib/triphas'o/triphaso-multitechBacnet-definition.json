@@ -1,5 +1,5 @@
 {
-  "description": "Watteco triphas'o atex v1.1.9",
+  "description": "Watteco triphas'o atex v1.1.10",
   "properties": {
     "sendHexFrame": {
       "type": "string",

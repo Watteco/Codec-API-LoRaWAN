@@ -1,5 +1,5 @@
 {
-  "description": "Watteco smartpilot wire v1.1.10",
+  "description": "Watteco smartpilot wire v1.1.11",
   "properties": {
     "sendHexFrame": {
       "type": "string",

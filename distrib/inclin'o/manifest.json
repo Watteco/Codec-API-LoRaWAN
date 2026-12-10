@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "name": "inclin'o",
+  "version": "1.1.10",
+  "description": "Driver for inclin'o sensor",
+  "entrypoint": "main.js",
+  "codecApi": {
+    "specification": "TS013",
+    "version": "1.0.0"
+  },
+  "source": {
+    "repository": "https://github.com/Watteco/Codec-API-LoRaWAN",
+    "commit": "dba2a8bb2fb4ce113739c55b1a4d3de47cbb3ccb",
+    "path": "devices/inclin'o"
+  },
+  "artifacts": {
+    "examples.json": {
+      "sha256": "5d3c58c1149e5c6fd91ca6835f61f40fc6dcb84cafb994f7b97c6c20fbefcf2d",
+      "size": 6642
+    },
+    "inclino-milesight-object-mapping.json": {
+      "sha256": "ba69772ce6690c7b7fbee299805bf3539fb8c226b563cc8501bf63a640465e0e",
+      "size": 9756
+    },
+    "inclino-multitechBacnet-definition.json": {
+      "sha256": "481635635bb961ad408e5b098bbf22190db75cc4476bfd4ba58a6ae83adb2bdd",
+      "size": 1455
+    },
+    "main.js": {
+      "sha256": "e5643d5bda07f06623f01ed7713f72000b10197043283b16578529b9d31ca1dc",
+      "size": 45003
+    },
+    "metadata.json": {
+      "sha256": "52dfcb481a0fa7ee16a2e8111445f9c3065f06b5a8338f0aa4e750d32bdc5009",
+      "size": 392
+    },
+    "uplink.schema.json": {
+      "sha256": "23151bb9c08ec563ada03d196f2e446c791596d8bbbe50e7056ae8ec9a5d08a5",
+      "size": 780
+    }
+  }
+}

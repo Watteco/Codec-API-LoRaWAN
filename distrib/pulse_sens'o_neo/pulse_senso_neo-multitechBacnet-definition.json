@@ -1,5 +1,5 @@
 {
-  "description": "Watteco pulse sens'o neo v1.1.0",
+  "description": "Watteco pulse sens'o neo v1.1.1",
   "properties": {
     "sendHexFrame": {
       "type": "string",

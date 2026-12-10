@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "name": "triphas'o kWh",
+  "version": "1.1.10",
+  "description": "Driver for triphas'o kWh sensor",
+  "entrypoint": "main.js",
+  "codecApi": {
+    "specification": "TS013",
+    "version": "1.0.0"
+  },
+  "source": {
+    "repository": "https://github.com/Watteco/Codec-API-LoRaWAN",
+    "commit": "dba2a8bb2fb4ce113739c55b1a4d3de47cbb3ccb",
+    "path": "devices/triphas'o_kWh"
+  },
+  "artifacts": {
+    "examples.json": {
+      "sha256": "9d5d82d57ce97fcca9b7b6448a18b63a6863a0d3426212e4b69f4031ed760958",
+      "size": 26044
+    },
+    "main.js": {
+      "sha256": "69076ca0313f62e3f97ef5fc5ebf97297659a4c783cc56666a125c6d7c9e1f5b",
+      "size": 47625
+    },
+    "metadata.json": {
+      "sha256": "f81347fc40657151443ccdbe6940b8467b136b64e0f0ddd0ea571b273831f879",
+      "size": 402
+    },
+    "triphaso_kWh-milesight-object-mapping.json": {
+      "sha256": "c355329dafba2e9d00f29512754a5fb1862fb4104db84ad9b90bfda4a4f17b1b",
+      "size": 34927
+    },
+    "triphaso_kWh-multitechBacnet-definition.json": {
+      "sha256": "6e6cf80fa519c2e0937f20fd2531b2bc4ce8542f3044af61594477c53cad2ade",
+      "size": 5986
+    },
+    "uplink.schema.json": {
+      "sha256": "23151bb9c08ec563ada03d196f2e446c791596d8bbbe50e7056ae8ec9a5d08a5",
+      "size": 780
+    }
+  }
+}

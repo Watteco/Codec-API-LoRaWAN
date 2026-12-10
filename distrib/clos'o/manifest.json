@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "name": "clos'o",
+  "version": "1.1.9",
+  "description": "Driver for clos'o sensor",
+  "entrypoint": "main.js",
+  "codecApi": {
+    "specification": "TS013",
+    "version": "1.0.0"
+  },
+  "source": {
+    "repository": "https://github.com/Watteco/Codec-API-LoRaWAN",
+    "commit": "dba2a8bb2fb4ce113739c55b1a4d3de47cbb3ccb",
+    "path": "devices/clos'o"
+  },
+  "artifacts": {
+    "closo-milesight-object-mapping.json": {
+      "sha256": "6d95433cc135054c5943279a1c644e8809167a781456a4f945faec7ac970965e",
+      "size": 12303
+    },
+    "closo-multitechBacnet-definition.json": {
+      "sha256": "1e0ec92a5bb57385a74b9774809c69c1fc56f70e180d8b29911ee932929f5a09",
+      "size": 1715
+    },
+    "examples.json": {
+      "sha256": "eb13f6b0037fabf9928d2e75ab01574f4591bbac3abf4a88f548319f759da3ad",
+      "size": 5494
+    },
+    "main.js": {
+      "sha256": "9b84932eca705fcbd7a7aa488ad1b2b3d344a6f0e533652b208e3c6789df0680",
+      "size": 44921
+    },
+    "metadata.json": {
+      "sha256": "0e119aaea5163d5f183945d707c62a41110d40d0e81f88552b0de56f912fb9be",
+      "size": 387
+    },
+    "uplink.schema.json": {
+      "sha256": "23151bb9c08ec563ada03d196f2e446c791596d8bbbe50e7056ae8ec9a5d08a5",
+      "size": 780
+    }
+  }
+}

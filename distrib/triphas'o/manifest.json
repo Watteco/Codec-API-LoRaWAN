@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "name": "triphas'o atex",
+  "version": "1.1.10",
+  "description": "Driver for triphas'o sensor",
+  "entrypoint": "main.js",
+  "codecApi": {
+    "specification": "TS013",
+    "version": "1.0.0"
+  },
+  "source": {
+    "repository": "https://github.com/Watteco/Codec-API-LoRaWAN",
+    "commit": "dba2a8bb2fb4ce113739c55b1a4d3de47cbb3ccb",
+    "path": "devices/triphas'o"
+  },
+  "artifacts": {
+    "examples.json": {
+      "sha256": "5f03d6630eedfa17765e28d825304e02451a01cadb2470331cd1ac792f24df14",
+      "size": 26012
+    },
+    "main.js": {
+      "sha256": "87dc9f65fbb588b084ee2d7c97a398c87ebbd7d1aec02a88198f030f0d4f529b",
+      "size": 47597
+    },
+    "metadata.json": {
+      "sha256": "03b216a3c8313c5a37fce143a735e8e61f30e97f21bafd090aed0d29872f3e95",
+      "size": 394
+    },
+    "triphaso-milesight-object-mapping.json": {
+      "sha256": "fe95961bca28d3871cd90f5d1e1e002b21228a4c0ad222d48282a753c6c2fcf6",
+      "size": 34807
+    },
+    "triphaso-multitechBacnet-definition.json": {
+      "sha256": "00f30aaa4b2dc05f059c6065c0cc6eb45645b6486ec8af5d209328370282756a",
+      "size": 5959
+    },
+    "uplink.schema.json": {
+      "sha256": "23151bb9c08ec563ada03d196f2e446c791596d8bbbe50e7056ae8ec9a5d08a5",
+      "size": 780
+    }
+  }
+}

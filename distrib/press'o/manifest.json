@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "name": "press'o",
+  "version": "1.1.9",
+  "description": "Driver for press'o sensor",
+  "entrypoint": "main.js",
+  "codecApi": {
+    "specification": "TS013",
+    "version": "1.0.0"
+  },
+  "source": {
+    "repository": "https://github.com/Watteco/Codec-API-LoRaWAN",
+    "commit": "dba2a8bb2fb4ce113739c55b1a4d3de47cbb3ccb",
+    "path": "devices/press'o"
+  },
+  "artifacts": {
+    "examples.json": {
+      "sha256": "08f591b893fce83dc27e53ec684669eea73cf80f331f526196a6cdfc95a33687",
+      "size": 6120
+    },
+    "main.js": {
+      "sha256": "22605fab1254617a00dac608b0721757da3b151c614b3a6c21d0eaba10eb3f1b",
+      "size": 45416
+    },
+    "metadata.json": {
+      "sha256": "5851b78d8ff9c095cc29be7f2716cba5d7dd5f675779877113bcb2ecdc8271ea",
+      "size": 389
+    },
+    "presso-milesight-object-mapping.json": {
+      "sha256": "a1e6d708497262264c9f29d654482fdb6b4949d8dab6e04cd69b1a6ddf966fea",
+      "size": 13641
+    },
+    "presso-multitechBacnet-definition.json": {
+      "sha256": "4c40fa40c6320e195d4bb462d404704e7a6fccdcc2acb24355f317fbc9812fd1",
+      "size": 2035
+    },
+    "uplink.schema.json": {
+      "sha256": "23151bb9c08ec563ada03d196f2e446c791596d8bbbe50e7056ae8ec9a5d08a5",
+      "size": 780
+    }
+  }
+}

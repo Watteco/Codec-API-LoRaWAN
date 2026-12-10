@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "name": "toran'o atex",
+  "version": "1.1.9",
+  "description": "Driver for toran'o atex sensor",
+  "entrypoint": "main.js",
+  "codecApi": {
+    "specification": "TS013",
+    "version": "1.0.0"
+  },
+  "source": {
+    "repository": "https://github.com/Watteco/Codec-API-LoRaWAN",
+    "commit": "dba2a8bb2fb4ce113739c55b1a4d3de47cbb3ccb",
+    "path": "devices/toran'o_atex"
+  },
+  "artifacts": {
+    "examples.json": {
+      "sha256": "4d822b914fdd5b1dd27bb860859167694053ee7f1cfcf07073e2f729b7f277fd",
+      "size": 7982
+    },
+    "main.js": {
+      "sha256": "0043d2a1f7a31c0ce761364f520d9aad04f3382d0f1cb54f57fcb7009947ecab",
+      "size": 46114
+    },
+    "metadata.json": {
+      "sha256": "d80540e76229048e783a823c916629f184c80519c682d35bed25ac0c664fe200",
+      "size": 399
+    },
+    "torano_atex-milesight-object-mapping.json": {
+      "sha256": "8df8b0aaa5701d4922257c6f41efbe8a87bf51ef6daa9ef8fba433daf8fd5d29",
+      "size": 14182
+    },
+    "torano_atex-multitechBacnet-definition.json": {
+      "sha256": "344afd7bc7642974e95ed1af42a122ab85c1dfdc270250bf3a405b7f8715c6a5",
+      "size": 2001
+    },
+    "uplink.schema.json": {
+      "sha256": "23151bb9c08ec563ada03d196f2e446c791596d8bbbe50e7056ae8ec9a5d08a5",
+      "size": 780
+    }
+  }
+}

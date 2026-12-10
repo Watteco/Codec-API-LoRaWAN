@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "name": "monit'o",
+  "version": "1.1.10",
+  "description": "Driver for monit'o sensor",
+  "entrypoint": "main.js",
+  "codecApi": {
+    "specification": "TS013",
+    "version": "1.0.0"
+  },
+  "source": {
+    "repository": "https://github.com/Watteco/Codec-API-LoRaWAN",
+    "commit": "dba2a8bb2fb4ce113739c55b1a4d3de47cbb3ccb",
+    "path": "devices/monit'o"
+  },
+  "artifacts": {
+    "examples.json": {
+      "sha256": "cf04ea6a9ef532be8c1a1619d6b59e918f6352a52032e36340a054bad8a3f0f3",
+      "size": 6165
+    },
+    "main.js": {
+      "sha256": "d7e07c294fcc8b7b8859947d1f49fd2dbcda8cd80b3ff57c466a1d19e6e804ac",
+      "size": 45209
+    },
+    "metadata.json": {
+      "sha256": "c537ce869f9c00387b33b39460eb482def512872e02312008145b1813dd807db",
+      "size": 390
+    },
+    "monito-milesight-object-mapping.json": {
+      "sha256": "f0c5094750f80f043d341413b881c543f150046feafee57b52e5d50d9c175b62",
+      "size": 9909
+    },
+    "monito-multitechBacnet-definition.json": {
+      "sha256": "e9d91340dc47758b56d8ba8ba425cb93e875ad72c931678e76099609a8d72131",
+      "size": 1556
+    },
+    "uplink.schema.json": {
+      "sha256": "23151bb9c08ec563ada03d196f2e446c791596d8bbbe50e7056ae8ec9a5d08a5",
+      "size": 780
+    }
+  }
+}

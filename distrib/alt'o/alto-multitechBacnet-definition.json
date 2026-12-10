@@ -1,5 +1,5 @@
 {
-  "description": "Watteco alt'o v1.1.2",
+  "description": "Watteco alt'o v1.1.3",
   "properties": {
     "sendHexFrame": {
       "type": "string",

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "pulse sens'o neo",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Driver for Pulse Sens'O Neo sensor with four pulse inputs",
   "entrypoint": "main.js",
   "codecApi": {
@@ -10,7 +10,7 @@
   },
   "source": {
     "repository": "https://github.com/Watteco/Codec-API-LoRaWAN",
-    "commit": "7eea5a9f1e34eeaf6d2a8eeadda0ba6b3d0ad6e0",
+    "commit": "dba2a8bb2fb4ce113739c55b1a4d3de47cbb3ccb",
     "path": "devices/pulse_sens'o_neo"
   },
   "artifacts": {
@@ -19,11 +19,11 @@
       "size": 7942
     },
     "main.js": {
-      "sha256": "450f9c6cf5aefaaad8d6570d626d5cd329f94c6150a4ec0342ebd65f1cc73654",
-      "size": 45635
+      "sha256": "46b2c6c97634a081fadf81377fd4d914987f2689ba4e66be2fe4c3966668baf2",
+      "size": 45778
     },
     "metadata.json": {
-      "sha256": "b8b1b6b4360da616eacdf6f401813e7b605922456520c72a68a0ab58d62801be",
+      "sha256": "e8a69d55ae9a09c2e630c6ada5ae0bb42e7e2af68ff4349fc1aa5c0cdca1bbc8",
       "size": 386
     },
     "pulse_senso_neo-milesight-object-mapping.json": {
@@ -31,7 +31,7 @@
       "size": 15157
     },
     "pulse_senso_neo-multitechBacnet-definition.json": {
-      "sha256": "8496889dacab049ebc358942783ea33117fea3e0d4b57c4e7d554a82de4552af",
+      "sha256": "3a9224381aea5552a5330eaa9d760cfce454ad4ff3faf4c26cb44d7b10c7dc08",
       "size": 2049
     },
     "uplink.schema.json": {

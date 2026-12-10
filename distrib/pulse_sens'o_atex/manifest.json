@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "name": "pulse sens'o atex",
+  "version": "1.1.9",
+  "description": "Driver for pulse sens'o atex sensor",
+  "entrypoint": "main.js",
+  "codecApi": {
+    "specification": "TS013",
+    "version": "1.0.0"
+  },
+  "source": {
+    "repository": "https://github.com/Watteco/Codec-API-LoRaWAN",
+    "commit": "dba2a8bb2fb4ce113739c55b1a4d3de47cbb3ccb",
+    "path": "devices/pulse_sens'o_atex"
+  },
+  "artifacts": {
+    "examples.json": {
+      "sha256": "becdc0e51c25abcd3daec6493e5b9878db168126704ee81cc770a5ff2b716127",
+      "size": 9056
+    },
+    "main.js": {
+      "sha256": "cf53aac0097779a9b1f9f24a9d504ee84cb7ab3e344b6bc8dbeab834556d6c5a",
+      "size": 45714
+    },
+    "metadata.json": {
+      "sha256": "f6ff07bd1868db56488ca4d79194daf9a2aed81ea04c977cedbdd6c5c399f26e",
+      "size": 409
+    },
+    "pulse_senso_atex-milesight-object-mapping.json": {
+      "sha256": "7444f8e3e47f78643285bdafbfcfa23d669b0ac5986848ea041827809398f112",
+      "size": 14511
+    },
+    "pulse_senso_atex-multitechBacnet-definition.json": {
+      "sha256": "53bf876f188d242588bf6bfbe4149470dfb028780e4941eab75801fe56fad970",
+      "size": 1955
+    },
+    "uplink.schema.json": {
+      "sha256": "23151bb9c08ec563ada03d196f2e446c791596d8bbbe50e7056ae8ec9a5d08a5",
+      "size": 780
+    }
+  }
+}

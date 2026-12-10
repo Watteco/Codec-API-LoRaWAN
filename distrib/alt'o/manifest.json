@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "name": "alt'o",
+  "version": "1.1.3",
+  "description": "Driver for alt'o sensor",
+  "entrypoint": "main.js",
+  "codecApi": {
+    "specification": "TS013",
+    "version": "1.0.0"
+  },
+  "source": {
+    "repository": "https://github.com/Watteco/Codec-API-LoRaWAN",
+    "commit": "dba2a8bb2fb4ce113739c55b1a4d3de47cbb3ccb",
+    "path": "devices/alt'o"
+  },
+  "artifacts": {
+    "alto-milesight-object-mapping.json": {
+      "sha256": "ebf6c2cb6aae199a34a086714c768cad560043d4cb1e2b751ccc167d74f9d77c",
+      "size": 10674
+    },
+    "alto-multitechBacnet-definition.json": {
+      "sha256": "ee0b032109a81f0f6810ab4a9ed01125dbf442afead816cbb996f335fe3ad09c",
+      "size": 1618
+    },
+    "examples.json": {
+      "sha256": "9f0b9d42e4780a6dc456d7d027ffbc1f8243fd86a7662db9b0ff3957daa45257",
+      "size": 6347
+    },
+    "main.js": {
+      "sha256": "215ea54be9e06dc7f2a23aeebfff9c14f687e802982b943ba32c0c51ec749b73",
+      "size": 45357
+    },
+    "metadata.json": {
+      "sha256": "a8b3bca0e31bf6005fe2c84aa56a9e589342b4a9d956f05769c8b55ec3714503",
+      "size": 381
+    },
+    "uplink.schema.json": {
+      "sha256": "23151bb9c08ec563ada03d196f2e446c791596d8bbbe50e7056ae8ec9a5d08a5",
+      "size": 780
+    }
+  }
+}

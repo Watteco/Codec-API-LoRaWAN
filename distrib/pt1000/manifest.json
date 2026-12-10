@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "name": "pt1000",
+  "version": "1.1.2",
+  "description": "Driver for PT1000 sensor",
+  "entrypoint": "main.js",
+  "codecApi": {
+    "specification": "TS013",
+    "version": "1.0.0"
+  },
+  "source": {
+    "repository": "https://github.com/Watteco/Codec-API-LoRaWAN",
+    "commit": "dba2a8bb2fb4ce113739c55b1a4d3de47cbb3ccb",
+    "path": "devices/pt1000"
+  },
+  "artifacts": {
+    "examples.json": {
+      "sha256": "267ef1a91c55a012248ad8ae292bcd080f40f63d663c127558afe7a3ee185e2f",
+      "size": 5994
+    },
+    "main.js": {
+      "sha256": "64faea993d357f3a88a9aeafdc73d216684e47eaf914fda53a8e9ae201924f66",
+      "size": 45017
+    },
+    "metadata.json": {
+      "sha256": "6332d393e00c0a7418da3afe5e43006480c0ecd96298ca2faa1e5296163adab0",
+      "size": 387
+    },
+    "pt1000-milesight-object-mapping.json": {
+      "sha256": "39d38647c1e99d94b3be7c2baf6ce8f24c548853c1bf97e769140fdacb9f8cd8",
+      "size": 9132
+    },
+    "pt1000-multitechBacnet-definition.json": {
+      "sha256": "07a32843a352817c776156f9ad6b4fb9dccc548fe70da214620f38b0f423e0a3",
+      "size": 1419
+    },
+    "uplink.schema.json": {
+      "sha256": "23151bb9c08ec563ada03d196f2e446c791596d8bbbe50e7056ae8ec9a5d08a5",
+      "size": 780
+    }
+  }
+}

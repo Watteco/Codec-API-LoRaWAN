@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "name": "indoor temperature",
+  "version": "1.1.9",
+  "description": "Driver for indoor temperature sensor",
+  "entrypoint": "main.js",
+  "codecApi": {
+    "specification": "TS013",
+    "version": "1.0.0"
+  },
+  "source": {
+    "repository": "https://github.com/Watteco/Codec-API-LoRaWAN",
+    "commit": "dba2a8bb2fb4ce113739c55b1a4d3de47cbb3ccb",
+    "path": "devices/indoor_temperature"
+  },
+  "artifacts": {
+    "examples.json": {
+      "sha256": "242d7def2b0cb1abe40046a81e042c23d16960c31f1ab072c28d390d04a4cb03",
+      "size": 4465
+    },
+    "indoor_temperature-milesight-object-mapping.json": {
+      "sha256": "3a2a1d7706d76f8cb0da57dcde27cc4b9abd128a940953dc745699c36acede62",
+      "size": 9523
+    },
+    "indoor_temperature-multitechBacnet-definition.json": {
+      "sha256": "03e1de7e208b8da619058eb181a53c3be9f8c3710fea6dfec4a3fda9e620178b",
+      "size": 1514
+    },
+    "main.js": {
+      "sha256": "2bf058ee135547ca24a6faf337a667f3d9ebd4a384a54891abe14e8135e6a784",
+      "size": 45047
+    },
+    "metadata.json": {
+      "sha256": "2675a73f02c3efe6d3d310be35150384b7e8f2ddb275cc67185f0255fb2ee104",
+      "size": 411
+    },
+    "uplink.schema.json": {
+      "sha256": "23151bb9c08ec563ada03d196f2e446c791596d8bbbe50e7056ae8ec9a5d08a5",
+      "size": 780
+    }
+  }
+}

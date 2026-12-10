@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "name": "modbus",
+  "version": "1.1.10",
+  "description": "Driver for modbus sensor",
+  "entrypoint": "main.js",
+  "codecApi": {
+    "specification": "TS013",
+    "version": "1.0.0"
+  },
+  "source": {
+    "repository": "https://github.com/Watteco/Codec-API-LoRaWAN",
+    "commit": "dba2a8bb2fb4ce113739c55b1a4d3de47cbb3ccb",
+    "path": "devices/modbus"
+  },
+  "artifacts": {
+    "examples.json": {
+      "sha256": "8c645cb88d9a0cd1dd8894f58ad54a7a93a893be7474c3ecc7200d87dcadb7c6",
+      "size": 15520
+    },
+    "main.js": {
+      "sha256": "5e973e74a7ab7c0ab3a5eca28429b37f89c9bce6198e73a78d6dd865292a0e83",
+      "size": 45779
+    },
+    "metadata.json": {
+      "sha256": "3533e2d25c46d2472db016dd817f8439e75e6ed9cd43571def9cf1b82030b4f1",
+      "size": 388
+    },
+    "modbus-milesight-object-mapping.json": {
+      "sha256": "7096714013ce65e7247bcab84aa54a857c0f9dfcca70765b31738ce2edc910c0",
+      "size": 34579
+    },
+    "modbus-multitechBacnet-definition.json": {
+      "sha256": "5a6af8bb30701e23a4dc8dc0ce011a21c8888345f01283b5133dd52ffec15189",
+      "size": 4528
+    },
+    "uplink.schema.json": {
+      "sha256": "23151bb9c08ec563ada03d196f2e446c791596d8bbbe50e7056ae8ec9a5d08a5",
+      "size": 780
+    }
+  }
+}
