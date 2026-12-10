@@ -46,7 +46,8 @@ The `input` object is built like this:
     }
 ```
 
-`bytes` is a byte array (or hex string) containing the Applicative layer of the frame to decode.  
+`bytes` contains the frame's application payload as a byte array or a hexadecimal string. In a string, you can separate complete bytes with whitespace or a colon, as in `310A 00:0C`. The codec rejects incomplete bytes and other characters.
+
 `fPort` is the decimal value of the sender port.  
 
 `recvTime` is the optional uplink reception timestamp. Pass the platform's reception time as an ISO 8601 string when available. If `recvTime` is missing or cannot be parsed, the codec uses the time it runs, which approximates the reception time when the platform decodes each uplink as it arrives.
@@ -362,7 +363,8 @@ L'objet `input` est construit comme ceci:
     }
 ```
 
-`bytes` est un tableau d'octets (ou une chaîne hexadécimale) contenant la couche applicative de la trame à décoder.  
+`bytes` contient la charge utile de la trame sous forme de tableau d’octets ou de chaîne hexadécimale. Dans une chaîne, on peut séparer les octets complets par des espaces, des tabulations, des retours à la ligne ou un deux-points, comme dans `310A 00:0C`. Le codec rejette les octets incomplets et les autres caractères.
+
 `fPort` est la valeur décimale du port de l'émetteur.  
 
 `recvTime` est l’horodatage facultatif de réception de l’uplink. Si la plateforme fournit cette date, transmettez-la sous forme de chaîne ISO 8601. Si `recvTime` est absent ou illisible, le codec utilise l’heure d’exécution, qui donne une approximation de l’heure de réception lorsque la plateforme décode chaque uplink dès son arrivée.

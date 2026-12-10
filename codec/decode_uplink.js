@@ -148,7 +148,8 @@ function addUnitsToData(data, units = {}) {
  * @returns {Object} - The decoded data with potential warnings or errors.
  */
 function watteco_decodeUplink(input, batch_parameters, endpoint_parameters, units, TIC_Decode=null) {
-    if (!input) {
+    // LoRaWAN port 0 carries MAC commands, not application payloads.
+    if (!input || input.fPort === 0) {
         return {
             data: {},
             warnings: [],
@@ -156,18 +157,14 @@ function watteco_decodeUplink(input, batch_parameters, endpoint_parameters, unit
     }
 
     if (typeof input.bytes === 'string') {
-        const hexString = input.bytes.replace(/[^0-9A-Fa-f]/g, '');
-        const bytes = [];
-        for (let i = 0; i < hexString.length; i += 2) {
-            bytes.push(parseInt(hexString.substr(i, 2), 16));
+        const hexString = input.bytes.trim();
+        if (hexString && !/^[0-9a-f]{2}(?:\s*(?::\s*)?[0-9a-f]{2})*$/i.test(hexString)) {
+            return { errors: "invalid hexadecimal payload", warnings: [] };
         }
-        input.bytes = bytes;
+        input.bytes = (hexString.match(/[0-9a-f]{2}/gi) || []).map(byte => parseInt(byte, 16));
     }
 
-    // LoRaWAN port 0 carries MAC commands, not application payloads.
-    // Some network servers still invoke the application codec for these
-    // network-only uplinks, including when the payload is empty.
-    if (input.fPort === 0 || !input.bytes || input.bytes.length === 0) {
+    if (!input.bytes || input.bytes.length === 0) {
         return {
             data: {},
             warnings: [],
