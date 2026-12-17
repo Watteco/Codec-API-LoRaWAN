@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "atm'o",
-  "version": "1.1.9",
+  "version": "1.1.10",
   "description": "Driver for atm'o sensor",
   "entrypoint": "main.js",
   "codecApi": {
@@ -10,7 +10,7 @@
   },
   "source": {
     "repository": "https://github.com/Watteco/Codec-API-LoRaWAN",
-    "commit": "dba2a8bb2fb4ce113739c55b1a4d3de47cbb3ccb",
+    "commit": "6dca411f14878f3b665181072b4e83f4ab1443fb",
     "path": "devices/atm'o"
   },
   "artifacts": {
@@ -19,20 +19,20 @@
       "size": 14293
     },
     "atmo-multitechBacnet-definition.json": {
-      "sha256": "b46e6697535e286cc1bfa36421473ca03ccd82b8f2755a4e23e89bf224e09f1f",
-      "size": 2045
+      "sha256": "6a581bcb8c318442a5a1c204b386be03b383ad56c90842409f587a7bb0728c08",
+      "size": 2046
     },
     "examples.json": {
-      "sha256": "515e17445580d6467bb36bf1608338f33f0c6b76e369b4032de2827ce430f085",
-      "size": 8526
+      "sha256": "dde5f6b01d28b4f55e2daa5379ad756a442b6ac93f1d48ecaab5333939c8adc9",
+      "size": 8180
     },
     "main.js": {
-      "sha256": "b2568be859d516f44f49c8581ac6ac0467330c17644e628c2b300c2ef6f99d20",
-      "size": 45394
+      "sha256": "3c555b091f3a879a57ea1e080fc10f380e65bd3ba157ed505e06b96aa7ce214f",
+      "size": 45497
     },
     "metadata.json": {
-      "sha256": "c5799aa8d80bd0f049a69b2615a0c3eeeb007499595f9cfb5437698baefecabe",
-      "size": 385
+      "sha256": "5820cde4b61d6ad550a2fac8153cba47e9c4efb9c94c02d944436f989aba702f",
+      "size": 386
     },
     "uplink.schema.json": {
       "sha256": "23151bb9c08ec563ada03d196f2e446c791596d8bbbe50e7056ae8ec9a5d08a5",

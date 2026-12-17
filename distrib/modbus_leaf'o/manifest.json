@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "modbus_leaf'o",
-  "version": "1.1.10",
+  "version": "1.1.11",
   "description": "Driver for Modbus Leaf'O sensor",
   "entrypoint": "main.js",
   "codecApi": {
@@ -10,7 +10,7 @@
   },
   "source": {
     "repository": "https://github.com/Watteco/Codec-API-LoRaWAN",
-    "commit": "dba2a8bb2fb4ce113739c55b1a4d3de47cbb3ccb",
+    "commit": "6dca411f14878f3b665181072b4e83f4ab1443fb",
     "path": "devices/modbus_leaf'o"
   },
   "artifacts": {
@@ -19,11 +19,11 @@
       "size": 4504
     },
     "main.js": {
-      "sha256": "a481f68f2b6e5493c7d410371557e25836208a468c01b610f356737f8ff16882",
-      "size": 50698
+      "sha256": "69c9c49103e4d0e939a725a8b757cfd82c1558058ef07367260caaba5843c660",
+      "size": 50800
     },
     "metadata.json": {
-      "sha256": "2887742bd2a9148feba40f2dbf7594cfbd1dc54fd0181869b772add1644f11d8",
+      "sha256": "df4162278d6d322dfcfbd2c9bc2c7eaeea0b1700af59a3318d7cc0d721411918",
       "size": 402
     },
     "modbus_leafo-milesight-object-mapping.json": {
@@ -31,7 +31,7 @@
       "size": 34579
     },
     "modbus_leafo-multitechBacnet-definition.json": {
-      "sha256": "31b5fe8374de7e96f69bddea3376de71f9980eaba134bee4574aa3e3e88fcb7a",
+      "sha256": "925aac13749c877566a22e2b86d6d5f692b66c0ccc313fd210474595a9f1e869",
       "size": 4541
     },
     "uplink.schema.json": {

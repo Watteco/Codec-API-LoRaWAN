@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "pt1000_400c",
-  "version": "1.1.2",
+  "version": "1.1.3",
   "description": "Driver for PT1000 400C sensor",
   "entrypoint": "main.js",
   "codecApi": {
@@ -10,20 +10,20 @@
   },
   "source": {
     "repository": "https://github.com/Watteco/Codec-API-LoRaWAN",
-    "commit": "dba2a8bb2fb4ce113739c55b1a4d3de47cbb3ccb",
+    "commit": "6dca411f14878f3b665181072b4e83f4ab1443fb",
     "path": "devices/pt1000_400c"
   },
   "artifacts": {
     "examples.json": {
-      "sha256": "877f22169101ea5160db6e6439577bd699ceee36e99500ee10fc2c335132c868",
-      "size": 5999
+      "sha256": "3900fecff6c04a203e511ce49f2389a4d14270c557759aff8a5e800229c1f540",
+      "size": 5753
     },
     "main.js": {
-      "sha256": "249bc131d515293973944a83913b4f0d2b5689ecccd434688015750ea4d51ba0",
-      "size": 45024
+      "sha256": "feab2ac0a646c6937d1ae78399a719cea01beaf48254c51c674db75474c1b474",
+      "size": 45126
     },
     "metadata.json": {
-      "sha256": "7807faa29248cbcd418b626494d1caf2f8e6d7cbf1cc72f224455c685e5205ce",
+      "sha256": "88fb145cad0054e31666ad229e23c54f6824a096636c2291648f4e8342c6c56a",
       "size": 397
     },
     "pt1000_400c-milesight-object-mapping.json": {
@@ -31,12 +31,12 @@
       "size": 9132
     },
     "pt1000_400c-multitechBacnet-definition.json": {
-      "sha256": "0f7560c47ddf8f1f13b633275456c357b6110d3181a0dc1f25c1d652c7282c1e",
+      "sha256": "b150b22285de5997957a82aac920976103547ed25762fe652075d223290e24c5",
       "size": 1429
     },
     "uplink.schema.json": {
-      "sha256": "23151bb9c08ec563ada03d196f2e446c791596d8bbbe50e7056ae8ec9a5d08a5",
-      "size": 780
+      "sha256": "e488a653cbb04d12e50ef6939813e7ba3fef6daa826190cd424f1bb29ffd4034",
+      "size": 751
     }
   }
 }

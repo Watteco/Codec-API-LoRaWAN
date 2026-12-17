@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "indoor temperature",
-  "version": "1.1.9",
+  "version": "1.1.10",
   "description": "Driver for indoor temperature sensor",
   "entrypoint": "main.js",
   "codecApi": {
@@ -10,29 +10,29 @@
   },
   "source": {
     "repository": "https://github.com/Watteco/Codec-API-LoRaWAN",
-    "commit": "dba2a8bb2fb4ce113739c55b1a4d3de47cbb3ccb",
+    "commit": "6dca411f14878f3b665181072b4e83f4ab1443fb",
     "path": "devices/indoor_temperature"
   },
   "artifacts": {
     "examples.json": {
-      "sha256": "242d7def2b0cb1abe40046a81e042c23d16960c31f1ab072c28d390d04a4cb03",
-      "size": 4465
+      "sha256": "6c249b58952b6bec08787a697af04c60e11a0be901daa3c10d32e75da3974128",
+      "size": 4274
     },
     "indoor_temperature-milesight-object-mapping.json": {
       "sha256": "3a2a1d7706d76f8cb0da57dcde27cc4b9abd128a940953dc745699c36acede62",
       "size": 9523
     },
     "indoor_temperature-multitechBacnet-definition.json": {
-      "sha256": "03e1de7e208b8da619058eb181a53c3be9f8c3710fea6dfec4a3fda9e620178b",
-      "size": 1514
+      "sha256": "53afbcf0d9742c2eb4ebe963093ba31cb721710da0647bad6b8db1341f19e46a",
+      "size": 1515
     },
     "main.js": {
-      "sha256": "2bf058ee135547ca24a6faf337a667f3d9ebd4a384a54891abe14e8135e6a784",
-      "size": 45047
+      "sha256": "eac10f6948d25a6ed3e454dd2b2b9ad1afb738580c4efcf8acd1df86f9184b18",
+      "size": 45150
     },
     "metadata.json": {
-      "sha256": "2675a73f02c3efe6d3d310be35150384b7e8f2ddb275cc67185f0255fb2ee104",
-      "size": 411
+      "sha256": "64dd27f433d65e80944fcd3bdd9c07fc42da3ac31307d797d73b8bff9d6898e5",
+      "size": 412
     },
     "uplink.schema.json": {
       "sha256": "23151bb9c08ec563ada03d196f2e446c791596d8bbbe50e7056ae8ec9a5d08a5",

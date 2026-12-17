@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "move'o lite",
-  "version": "1.1.9",
+  "version": "1.1.10",
   "description": "Driver for Move'o lite sensor",
   "entrypoint": "main.js",
   "codecApi": {
@@ -10,29 +10,29 @@
   },
   "source": {
     "repository": "https://github.com/Watteco/Codec-API-LoRaWAN",
-    "commit": "dba2a8bb2fb4ce113739c55b1a4d3de47cbb3ccb",
+    "commit": "6dca411f14878f3b665181072b4e83f4ab1443fb",
     "path": "devices/move'o_lite"
   },
   "artifacts": {
     "examples.json": {
-      "sha256": "444a2ffdf61d7965a48261a9c545396c46660c0ad05cb7fa7d84981031b75b9f",
-      "size": 6765
+      "sha256": "9d7f4ab609b15269d1b3133e340f6507e9da8e440832c12db9612237059a8254",
+      "size": 6482
     },
     "main.js": {
-      "sha256": "dfbc528550f115a43d06b3d9e633a3e9f715142a8f58ce14ad1838a4c741e413",
-      "size": 45215
+      "sha256": "2f2ea48c6f045a6b214a0fa0ebaf6c8a6b1b665c5563fdc378896fc7ffcbbb0a",
+      "size": 45318
     },
     "metadata.json": {
-      "sha256": "d35306c67f160c7148ec3c2db4a115617e17db9ba3b3c4300ce1e805086953e1",
-      "size": 397
+      "sha256": "840cd445d4dae3733051e36ab204f736ea4d5d2ec45efdc4c0d02d524b3a9707",
+      "size": 398
     },
     "moveo_lite-milesight-object-mapping.json": {
       "sha256": "2ff80d83d4e1e3f4bfd3cc804414ec856cef6175f33e22382060e35603115074",
       "size": 12213
     },
     "moveo_lite-multitechBacnet-definition.json": {
-      "sha256": "966c78a84b3693c220df17e0eddc125619ed53989246467588e1c2eb439371b4",
-      "size": 1682
+      "sha256": "05d57a365a69778574a59e09f403323ba7763f160ac2eebf08619099d7dd897a",
+      "size": 1683
     },
     "uplink.schema.json": {
       "sha256": "23151bb9c08ec563ada03d196f2e446c791596d8bbbe50e7056ae8ec9a5d08a5",

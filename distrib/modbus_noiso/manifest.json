@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "name": "modbus_noiso",
+  "version": "1.1.11",
+  "description": "Driver for the Modbus Nois'O sensor with a RENKE noise probe",
+  "entrypoint": "main.js",
+  "codecApi": {
+    "specification": "TS013",
+    "version": "1.0.0"
+  },
+  "source": {
+    "repository": "https://github.com/Watteco/Codec-API-LoRaWAN",
+    "commit": "6dca411f14878f3b665181072b4e83f4ab1443fb",
+    "path": "devices/modbus_noiso"
+  },
+  "artifacts": {
+    "examples.json": {
+      "sha256": "2023411fa8bc9540a8ffc27b6ce5d7b66e878f742dc050dd98ea33b7fd930821",
+      "size": 2811
+    },
+    "main.js": {
+      "sha256": "d6769ea1bce9b0a30f06b2a215e0f621dd9360b30c6777f96a7d4e02d0911a82",
+      "size": 46510
+    },
+    "metadata.json": {
+      "sha256": "2c58eefb5f94b512879a91871bdc2ce576b15809712407807e5dbb5eba6d82e0",
+      "size": 407
+    },
+    "modbus_noiso-milesight-object-mapping.json": {
+      "sha256": "225034a7d3ffc255807abab4a825fe6aedeb3d62d2fe2462ca43784f14aad530",
+      "size": 12273
+    },
+    "modbus_noiso-multitechBacnet-definition.json": {
+      "sha256": "a37cd46718cacddf1c19899131abda97487ed29a6d125a5646986e48a0e61830",
+      "size": 1853
+    },
+    "uplink.schema.json": {
+      "sha256": "758abb2e0573107f2f07fee72eaab329e45d0bea3aa365a083a36e7583aa508a",
+      "size": 1208
+    }
+  }
+}

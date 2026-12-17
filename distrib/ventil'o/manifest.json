@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "ventil'o",
-  "version": "1.1.9",
+  "version": "1.1.10",
   "description": "Driver for ventil'o sensor",
   "entrypoint": "main.js",
   "codecApi": {
@@ -10,21 +10,21 @@
   },
   "source": {
     "repository": "https://github.com/Watteco/Codec-API-LoRaWAN",
-    "commit": "dba2a8bb2fb4ce113739c55b1a4d3de47cbb3ccb",
+    "commit": "6dca411f14878f3b665181072b4e83f4ab1443fb",
     "path": "devices/ventil'o"
   },
   "artifacts": {
     "examples.json": {
-      "sha256": "7165bf22344daf793525a9b6c90c2f261b8e939aaf67ca7cf4bd8dced3cdbf20",
-      "size": 7177
+      "sha256": "42fc04ef500c26bd50f354dca9b762c429ec4073dc8f59d86088a2ac7eee34ea",
+      "size": 6881
     },
     "main.js": {
-      "sha256": "98cd7380e1adfdc0881aea42d79d54c938e6abbdb5da90ffeab608c28a11ea05",
-      "size": 45748
+      "sha256": "db01a7df54b111026d3c70f173e2d61f43bc932109bf95f290f33e5ed7fad7fc",
+      "size": 45851
     },
     "metadata.json": {
-      "sha256": "3db10c3d86431f33bfe32193b02d417fc189b94c6e2ec2f8c0030fe3646c3f4b",
-      "size": 391
+      "sha256": "3bac78fc7934d6d6394c0ce51244da72d5aa890e8b08b7d0f58578cec1312d05",
+      "size": 392
     },
     "uplink.schema.json": {
       "sha256": "23151bb9c08ec563ada03d196f2e446c791596d8bbbe50e7056ae8ec9a5d08a5",
@@ -35,8 +35,8 @@
       "size": 12940
     },
     "ventilo-multitechBacnet-definition.json": {
-      "sha256": "50fe45d27a7e187c82b519223292ed2114ccf3b63260c227c3f7ed811c010091",
-      "size": 1994
+      "sha256": "70193857a74c8d55cecf10cf60efa8744b80cf7758a48c4cea7de07613734531",
+      "size": 1995
     }
   }
 }

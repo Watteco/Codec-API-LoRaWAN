@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "modbus_soil'o",
-  "version": "1.1.10",
+  "version": "1.1.11",
   "description": "Driver for Modbus Soil'O sensor",
   "entrypoint": "main.js",
   "codecApi": {
@@ -10,7 +10,7 @@
   },
   "source": {
     "repository": "https://github.com/Watteco/Codec-API-LoRaWAN",
-    "commit": "dba2a8bb2fb4ce113739c55b1a4d3de47cbb3ccb",
+    "commit": "6dca411f14878f3b665181072b4e83f4ab1443fb",
     "path": "devices/modbus_soil'o"
   },
   "artifacts": {
@@ -19,11 +19,11 @@
       "size": 4504
     },
     "main.js": {
-      "sha256": "c6f755e3135e5bbef5a928ba9d4ea3713a90770e423bf218adbb6a59fa4e19fb",
-      "size": 50696
+      "sha256": "10435c63bb853ca34efa35ebfaf3b290e58988915ff3eb8bd8bc75e0ad931b51",
+      "size": 50798
     },
     "metadata.json": {
-      "sha256": "6b2f9ede800728ae298c9ff7afbc3757bf2c12f91da56beb30e4e47902611e25",
+      "sha256": "74ba3db75b602a20a151a66a617b3dce7f299e41b0e4003b8114ec8287f00d56",
       "size": 402
     },
     "modbus_soilo-milesight-object-mapping.json": {
@@ -31,7 +31,7 @@
       "size": 34579
     },
     "modbus_soilo-multitechBacnet-definition.json": {
-      "sha256": "cfb0ceeedb11386c0d33803d2214367e682267b4d59f092fe0ef96d799551476",
+      "sha256": "a9b46fc6698626ae591a1e046b9d5c280c89852402ead0bb9fd0fc34cd9c2f1a",
       "size": 4541
     },
     "uplink.schema.json": {

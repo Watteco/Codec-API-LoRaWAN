@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "smartpilot wire",
-  "version": "1.1.11",
+  "version": "1.1.12",
   "description": "Driver for Smartpilot wire sensor",
   "entrypoint": "main.js",
   "codecApi": {
@@ -10,20 +10,20 @@
   },
   "source": {
     "repository": "https://github.com/Watteco/Codec-API-LoRaWAN",
-    "commit": "dba2a8bb2fb4ce113739c55b1a4d3de47cbb3ccb",
+    "commit": "6dca411f14878f3b665181072b4e83f4ab1443fb",
     "path": "devices/smartpilot_wire"
   },
   "artifacts": {
     "examples.json": {
-      "sha256": "99e167f3ee1c7db580a9ebc5888c135e4bfd61c3c25fdb29ca8d0de35e050689",
-      "size": 4825
+      "sha256": "2115d0f879627fc938485446252355bce0da790115260bf444db85bd54564eba",
+      "size": 4610
     },
     "main.js": {
-      "sha256": "310dfabbc19d43418e1065e097fa70b8bcb27bd83e89f8ecd486d975c44c4ccd",
-      "size": 44942
+      "sha256": "35881290598a40254e302977d659fef940d4787344a85a00c16d791c909ea93c",
+      "size": 45044
     },
     "metadata.json": {
-      "sha256": "7de2ae521d9671194e38b19ec2023aa241d3366aa61d4fe3d7d8dbcb10c633c4",
+      "sha256": "25e024d0b57798f4c6be01e270588963c87b89582f6886c3360e5da13f7ed1bd",
       "size": 402
     },
     "smartpilot_wire-milesight-object-mapping.json": {
@@ -31,7 +31,7 @@
       "size": 9510
     },
     "smartpilot_wire-multitechBacnet-definition.json": {
-      "sha256": "b8e5c4ec383b3b0fe273941ec4953793b785341aaeff166fd88bba153097a776",
+      "sha256": "6acecdbd2e142ea5c624c3852fddc124ac0afe6eed72b68fd0ac955b15bbc186",
       "size": 1490
     },
     "uplink.schema.json": {

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "hygrotemp'o",
-  "version": "1.1.9",
+  "version": "1.1.10",
   "description": "Driver for Hygrotemp'o sensor",
   "entrypoint": "main.js",
   "codecApi": {
@@ -10,29 +10,29 @@
   },
   "source": {
     "repository": "https://github.com/Watteco/Codec-API-LoRaWAN",
-    "commit": "dba2a8bb2fb4ce113739c55b1a4d3de47cbb3ccb",
+    "commit": "6dca411f14878f3b665181072b4e83f4ab1443fb",
     "path": "devices/hygrotemp'o"
   },
   "artifacts": {
     "examples.json": {
-      "sha256": "2f22146e6ee7e1de6fa5d15eaddb0b605433b709ec324da7dd524e673a85f251",
-      "size": 9575
+      "sha256": "60dc2ac84a8947f68e161cf8f2e3a66740fb01612d71855c4f81fd571509f370",
+      "size": 9207
     },
     "hygrotempo-milesight-object-mapping.json": {
       "sha256": "096dda82bb495db575f374b977a6c4dd8566c42b0920ebfa0b82b4d05a1a5924",
       "size": 10184
     },
     "hygrotempo-multitechBacnet-definition.json": {
-      "sha256": "6a8dcb7501712a3972e0c4284dd88274390e3bcb91c865af50834256b141b616",
-      "size": 1554
+      "sha256": "2bae9c1772ba024f6969f442dcd8699000ed07a64a3f7688b3eacacd334d4b22",
+      "size": 1555
     },
     "main.js": {
-      "sha256": "db4e6e7e8076bd029eac7f307bdcf50349e3f088a0e6d1662069000280297acb",
-      "size": 45207
+      "sha256": "cce36bc0e91fcfb2bff423a28e8b553302c335227196f3f01cc6462b37fc85c7",
+      "size": 45310
     },
     "metadata.json": {
-      "sha256": "16f5322b1d9a92e0433baf470a3b11add512a97296ab1b32ee879ccc0d6b416b",
-      "size": 397
+      "sha256": "30cf5007fecc8a90449b744d3e3bb466e3086ee008aa8ce4504be76e2310b478",
+      "size": 398
     },
     "uplink.schema.json": {
       "sha256": "23151bb9c08ec563ada03d196f2e446c791596d8bbbe50e7056ae8ec9a5d08a5",

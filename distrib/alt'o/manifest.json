@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "alt'o",
-  "version": "1.1.3",
+  "version": "1.1.4",
   "description": "Driver for alt'o sensor",
   "entrypoint": "main.js",
   "codecApi": {
@@ -10,7 +10,7 @@
   },
   "source": {
     "repository": "https://github.com/Watteco/Codec-API-LoRaWAN",
-    "commit": "dba2a8bb2fb4ce113739c55b1a4d3de47cbb3ccb",
+    "commit": "6dca411f14878f3b665181072b4e83f4ab1443fb",
     "path": "devices/alt'o"
   },
   "artifacts": {
@@ -19,24 +19,24 @@
       "size": 10674
     },
     "alto-multitechBacnet-definition.json": {
-      "sha256": "ee0b032109a81f0f6810ab4a9ed01125dbf442afead816cbb996f335fe3ad09c",
+      "sha256": "9dfd7ef4f968d5f516a67fee52da8bef3224964c0c79a2732741dfb2568de21f",
       "size": 1618
     },
     "examples.json": {
-      "sha256": "9f0b9d42e4780a6dc456d7d027ffbc1f8243fd86a7662db9b0ff3957daa45257",
-      "size": 6347
+      "sha256": "19e2f2883e4933545fb6a28cf21eaf81bfc5d4f38cfcea1c3829450cb0871285",
+      "size": 6091
     },
     "main.js": {
-      "sha256": "215ea54be9e06dc7f2a23aeebfff9c14f687e802982b943ba32c0c51ec749b73",
-      "size": 45357
+      "sha256": "9ef94838cabe714746d6fa2b2ee2d4b0a86e6ee40270d7bdbe1cc3e7b3aa78aa",
+      "size": 45459
     },
     "metadata.json": {
-      "sha256": "a8b3bca0e31bf6005fe2c84aa56a9e589342b4a9d956f05769c8b55ec3714503",
+      "sha256": "1bc95f9b31e70f7f9d237c8311bda88e788595d99277ef8621d986377a74257c",
       "size": 381
     },
     "uplink.schema.json": {
-      "sha256": "23151bb9c08ec563ada03d196f2e446c791596d8bbbe50e7056ae8ec9a5d08a5",
-      "size": 780
+      "sha256": "e488a653cbb04d12e50ef6939813e7ba3fef6daa826190cd424f1bb29ffd4034",
+      "size": 751
     }
   }
 }

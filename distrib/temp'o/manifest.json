@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "temp'o",
-  "version": "1.1.9",
+  "version": "1.1.10",
   "description": "Driver for Temp'o sensor",
   "entrypoint": "main.js",
   "codecApi": {
@@ -10,29 +10,29 @@
   },
   "source": {
     "repository": "https://github.com/Watteco/Codec-API-LoRaWAN",
-    "commit": "dba2a8bb2fb4ce113739c55b1a4d3de47cbb3ccb",
+    "commit": "6dca411f14878f3b665181072b4e83f4ab1443fb",
     "path": "devices/temp'o"
   },
   "artifacts": {
     "examples.json": {
-      "sha256": "049630df5abb10cd0292821d3dc82c91d238b0e6a39630954b53ddcc73d28e1d",
-      "size": 6752
+      "sha256": "3c3c308b2d675b98bfd5cc051d44f2f227caa34b6abce5cf5e7c6962787490c5",
+      "size": 6493
     },
     "main.js": {
-      "sha256": "deccce5570bed0c517532a4e365d902c0ec4005a49621992b717d586b638aa27",
-      "size": 44963
+      "sha256": "1c488041184784854003e1b3f8e0f0c9a41d2f3c8904e4f17c540e94d270a7eb",
+      "size": 45066
     },
     "metadata.json": {
-      "sha256": "4c337a7d53f572df3435f40465d2e26393d4394ba911b46ccd94c438e12bb958",
-      "size": 387
+      "sha256": "9db925a4143b7ca45322cb4658f1aa14be6dcc53c01b4e4f034ae1b7fea9ad15",
+      "size": 388
     },
     "tempo-milesight-object-mapping.json": {
       "sha256": "859afcbc25cc34f8454ebf2ea2ca4fc23d46ea36327837048f33a25e302128a1",
       "size": 9390
     },
     "tempo-multitechBacnet-definition.json": {
-      "sha256": "18e0b89247a689d9cc27036dc7f10b523c05681ccbcbbdb1a44dc2e6ae20043a",
-      "size": 1344
+      "sha256": "6d5c3960acbaea9568e804299dde0bf531291dce3c26e7adbe91749d875e3a35",
+      "size": 1345
     },
     "uplink.schema.json": {
       "sha256": "23151bb9c08ec563ada03d196f2e446c791596d8bbbe50e7056ae8ec9a5d08a5",

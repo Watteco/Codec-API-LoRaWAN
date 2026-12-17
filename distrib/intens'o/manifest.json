@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "intens'o",
-  "version": "1.1.9",
+  "version": "1.1.10",
   "description": "Driver for intens'o sensor",
   "entrypoint": "main.js",
   "codecApi": {
@@ -10,29 +10,29 @@
   },
   "source": {
     "repository": "https://github.com/Watteco/Codec-API-LoRaWAN",
-    "commit": "dba2a8bb2fb4ce113739c55b1a4d3de47cbb3ccb",
+    "commit": "6dca411f14878f3b665181072b4e83f4ab1443fb",
     "path": "devices/intens'o"
   },
   "artifacts": {
     "examples.json": {
-      "sha256": "45d0331381afdfcb46d66257468e64b19dc5eac76e086942d301f90729097faf",
-      "size": 5971
+      "sha256": "fd1466537ef522b394d3a7bb9a3cb03f87fac60b42176bdc0dc5516460104ad3",
+      "size": 5723
     },
     "intenso-milesight-object-mapping.json": {
       "sha256": "d82226718ee6b399a579e74e76699073ad7395f95cd6a44d20a661732a1c25ab",
       "size": 9114
     },
     "intenso-multitechBacnet-definition.json": {
-      "sha256": "57dcb67316fa785f177524ef7aaad0aa899c10ad1fc09eab34a9af492010eb18",
-      "size": 1413
+      "sha256": "3ea69bbc348d647ee9ba8f545144676596df8cff50558c41675774251be8b806",
+      "size": 1414
     },
     "main.js": {
-      "sha256": "a32e65a63498f72daaa9f6f87af1d4a94298cce78278f8caeab38d24375ac146",
-      "size": 45021
+      "sha256": "31870328af79397578bf4b4dd5572d923263e0e05e2b651deedc3dd1d217fa57",
+      "size": 45124
     },
     "metadata.json": {
-      "sha256": "81abdf04372c199d2f840d7119eeafe723fe99fa2fcbc1ef82f214dd7335e583",
-      "size": 391
+      "sha256": "1d7decc05d3577755d20d40ce11fd25c9ff89eb1ab7c0f59e4ce5665ff495099",
+      "size": 392
     },
     "uplink.schema.json": {
       "sha256": "23151bb9c08ec563ada03d196f2e446c791596d8bbbe50e7056ae8ec9a5d08a5",

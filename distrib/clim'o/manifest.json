@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "clim'o",
-  "version": "1.1.9",
+  "version": "1.1.10",
   "description": "Driver for Clim'o sensor",
   "entrypoint": "main.js",
   "codecApi": {
@@ -10,7 +10,7 @@
   },
   "source": {
     "repository": "https://github.com/Watteco/Codec-API-LoRaWAN",
-    "commit": "dba2a8bb2fb4ce113739c55b1a4d3de47cbb3ccb",
+    "commit": "6dca411f14878f3b665181072b4e83f4ab1443fb",
     "path": "devices/clim'o"
   },
   "artifacts": {
@@ -19,20 +19,20 @@
       "size": 10184
     },
     "climo-multitechBacnet-definition.json": {
-      "sha256": "c93175f3906ecb00d6eeae49a965dfde97cbab48d32ff8246a9fe10b85df8b86",
-      "size": 1487
+      "sha256": "e4acde37f3901c218b2dddc556f868ea478e22b7cb47f6947823cd6bfd26f605",
+      "size": 1488
     },
     "examples.json": {
-      "sha256": "2f22146e6ee7e1de6fa5d15eaddb0b605433b709ec324da7dd524e673a85f251",
-      "size": 9575
+      "sha256": "60dc2ac84a8947f68e161cf8f2e3a66740fb01612d71855c4f81fd571509f370",
+      "size": 9207
     },
     "main.js": {
-      "sha256": "5f52c3e1010b5d2dd9ee048097e79d746ff51274a8f5e28992af0cd01db5282b",
-      "size": 45202
+      "sha256": "e3ea00ece5a0629e019791728fe7bc06e732481ecafff27d2dbf2ade56008532",
+      "size": 45305
     },
     "metadata.json": {
-      "sha256": "c1e246ac5c9c27d6c5b98ee120e9682d9d41f11062c812058c966b84e0b28cdb",
-      "size": 387
+      "sha256": "19ac0ddeacb19e35b77c36b7c437ba18bd7a56719507456fc6d256b94f8daa3d",
+      "size": 388
     },
     "uplink.schema.json": {
       "sha256": "23151bb9c08ec563ada03d196f2e446c791596d8bbbe50e7056ae8ec9a5d08a5",

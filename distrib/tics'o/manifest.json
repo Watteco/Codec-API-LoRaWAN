@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "tics'o",
-  "version": "1.1.12",
+  "version": "1.1.13",
   "description": "Driver for tics'o sensor",
   "entrypoint": "main.js",
   "codecApi": {
@@ -10,29 +10,29 @@
   },
   "source": {
     "repository": "https://github.com/Watteco/Codec-API-LoRaWAN",
-    "commit": "dba2a8bb2fb4ce113739c55b1a4d3de47cbb3ccb",
+    "commit": "6dca411f14878f3b665181072b4e83f4ab1443fb",
     "path": "devices/tics'o"
   },
   "artifacts": {
     "examples.json": {
-      "sha256": "fd543c8220ce84e6d974b3a117149931dc66ec855609fae9e3666a9e83c3a1e0",
-      "size": 17798
+      "sha256": "6f17b892d10408c057b3f9ef2112784c1598dec48e3f6749c29f552af8ac7f45",
+      "size": 17101
     },
     "main.js": {
-      "sha256": "5664db3353b1daa28a8c72d7797b1a5c2457636be4295b4132ef350ac52fa183",
-      "size": 57261
+      "sha256": "5da2cff9a2d08a82178e58b1ebcca818b6e3c9825e3dff9207b42cd61ecf971a",
+      "size": 57363
     },
     "metadata.json": {
-      "sha256": "84d7f7678bce1114dc5ef17e615e7c86724e780502b97fb6765737ec0a08d980",
+      "sha256": "36bf54a9b6b58320a598ebcb2e3517836073bf829ada2785816c31da39928f26",
       "size": 388
     },
     "ticso-milesight-object-mapping.json": {
-      "sha256": "33146530128c8c4bd7b4160b6382edf75af32dbc8bd9ac483a444ecef4d27f95",
-      "size": 116892
+      "sha256": "f47ed903c1a9ea2ab4884ff51e2c19ee3c07868cfb1603aeab2481a1a54e3080",
+      "size": 113289
     },
     "ticso-multitechBacnet-definition.json": {
-      "sha256": "c668c21f904015a60e0e9afcb01adbd1bfd355595c48196205c9aa6f4a6be6af",
-      "size": 18961
+      "sha256": "646c8f3e3e5c4f64347e9246156803256e4526592929df78c75069b1d899021c",
+      "size": 17869
     },
     "uplink.schema.json": {
       "sha256": "23151bb9c08ec563ada03d196f2e446c791596d8bbbe50e7056ae8ec9a5d08a5",

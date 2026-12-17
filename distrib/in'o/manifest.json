@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "in'o",
-  "version": "1.1.9",
+  "version": "1.1.10",
   "description": "Driver for in'o sensor",
   "entrypoint": "main.js",
   "codecApi": {
@@ -10,29 +10,29 @@
   },
   "source": {
     "repository": "https://github.com/Watteco/Codec-API-LoRaWAN",
-    "commit": "dba2a8bb2fb4ce113739c55b1a4d3de47cbb3ccb",
+    "commit": "6dca411f14878f3b665181072b4e83f4ab1443fb",
     "path": "devices/in'o"
   },
   "artifacts": {
     "examples.json": {
-      "sha256": "b5469080a9274bf592fcaa4171938e92f69d741545aec3e5c0422358cc459871",
-      "size": 9297
+      "sha256": "7c32d15927f2dd4cc41699b741263a2e0584744b1c632f4743a3683754db03fb",
+      "size": 8910
     },
     "ino-milesight-object-mapping.json": {
       "sha256": "5bcf7f84986ee9af9e634004655bf57d800cd869d5a0d3069ffcb3dc52e25a04",
       "size": 24679
     },
     "ino-multitechBacnet-definition.json": {
-      "sha256": "599b8ec44b3a91046bc0039fe46c849374971d5c0ab2559b13ef888c2552e0d6",
-      "size": 3124
+      "sha256": "29fc128b6a29e1a319f49c5f449a0968e473ee766093b32259c0e5b8dfaefe6c",
+      "size": 3125
     },
     "main.js": {
-      "sha256": "eecde0b78f6b502f002589bf79002f492c2ef463735ba2eeb596dd6fe575a41e",
-      "size": 45504
+      "sha256": "d0eaf3c917a302d2f2cefb5df34f2a6f3d0b1102903448866ebf241dd8f95916",
+      "size": 45607
     },
     "metadata.json": {
-      "sha256": "963b13efea6aa936ce3cb0f937c127fd9a411f16d5520342eda21ed21a30c7e0",
-      "size": 383
+      "sha256": "370d4e039e35101e4531e8d28df19e265d17d5183248ee1f4f0a91c75b65bc0a",
+      "size": 384
     },
     "uplink.schema.json": {
       "sha256": "23151bb9c08ec563ada03d196f2e446c791596d8bbbe50e7056ae8ec9a5d08a5",

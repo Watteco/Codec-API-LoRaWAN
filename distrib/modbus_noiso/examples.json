@@ -1,0 +1,81 @@
+[
+  {
+    "type": "uplink",
+    "description": "RENKE noise report with Modbus function 03",
+    "input": {
+      "bytes": "110a800700014105010302028f",
+      "fPort": 125,
+      "recvTime": "2026-12-16T12:00:00.000Z"
+    },
+    "output": {
+      "data": {
+        "samples": [
+          { "variable": "modbus_payload", "value": "028F", "date": "2026-12-16T12:00:00.000Z" },
+          { "variable": "modbus_slaveID", "value": 1, "date": "2026-12-16T12:00:00.000Z" },
+          { "variable": "modbus_fnctID", "value": 3, "date": "2026-12-16T12:00:00.000Z" },
+          { "variable": "modbus_datasize", "value": 2, "date": "2026-12-16T12:00:00.000Z" },
+          { "variable": "noise", "value": 65.5, "date": "2026-12-16T12:00:00.000Z", "unit": "dB" }
+        ],
+        "modbus_payload": "028F",
+        "modbus_slaveID": 1,
+        "modbus_fnctID": 3,
+        "modbus_datasize": 2,
+        "noise": 65.5,
+        "noise_unit": "dB"
+      },
+      "warnings": []
+    }
+  },
+  {
+    "type": "uplink",
+    "description": "Voltage report with external power and disposable battery readings",
+    "input": {
+      "bytes": "110a00500006410703050ce40e6804",
+      "fPort": 125,
+      "recvTime": "2026-12-16T12:00:00.000Z"
+    },
+    "output": {
+      "data": {
+        "samples": [
+          { "variable": "main_or_external_voltage", "value": 3.3, "date": "2026-12-16T12:00:00.000Z", "unit": "V" },
+          { "variable": "disposable_battery_voltage", "value": 3.688, "date": "2026-12-16T12:00:00.000Z", "unit": "V" }
+        ],
+        "main_or_external_voltage": 3.3,
+        "main_or_external_voltage_unit": "V",
+        "disposable_battery_voltage": 3.688,
+        "disposable_battery_voltage_unit": "V"
+      },
+      "warnings": []
+    }
+  },
+  {
+    "type": "uplink",
+    "description": "Modbus response with an unsupported noise function",
+    "input": {
+      "bytes": "110a800700014105010402028f",
+      "fPort": 125,
+      "recvTime": "2026-12-16T12:00:00.000Z"
+    },
+    "output": {
+      "data": {
+        "samples": [
+          { "variable": "modbus_payload", "value": "028F", "date": "2026-12-16T12:00:00.000Z" },
+          { "variable": "modbus_slaveID", "value": 1, "date": "2026-12-16T12:00:00.000Z" },
+          { "variable": "modbus_fnctID", "value": 4, "date": "2026-12-16T12:00:00.000Z" },
+          { "variable": "modbus_datasize", "value": 2, "date": "2026-12-16T12:00:00.000Z" }
+        ],
+        "modbus_payload": "028F",
+        "modbus_slaveID": 1,
+        "modbus_fnctID": 4,
+        "modbus_datasize": 2
+      },
+      "warnings": ["Unrecognized Modbus noise response"]
+    }
+  },
+  {
+    "type": "downlink-encode",
+    "description": "Reboot device",
+    "input": { "data": { "sendReboot": true } },
+    "output": { "bytes": [17, 80, 0, 80, 0], "fPort": 125, "warnings": [] }
+  }
+]

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "flash'o",
-  "version": "1.1.9",
+  "version": "1.1.10",
   "description": "Driver for flash'o sensor",
   "entrypoint": "main.js",
   "codecApi": {
@@ -10,29 +10,29 @@
   },
   "source": {
     "repository": "https://github.com/Watteco/Codec-API-LoRaWAN",
-    "commit": "dba2a8bb2fb4ce113739c55b1a4d3de47cbb3ccb",
+    "commit": "6dca411f14878f3b665181072b4e83f4ab1443fb",
     "path": "devices/flash'o"
   },
   "artifacts": {
     "examples.json": {
-      "sha256": "ae599a0a9e8c25c9c4cbec3a4bcd8156df008b927d56b5350b5ba6e280349bbb",
-      "size": 5883
+      "sha256": "b09977a327cd0bafd295c01a542ea999810893b4059f05c68e63b0ea2709cc3a",
+      "size": 5636
     },
     "flasho-milesight-object-mapping.json": {
       "sha256": "71862666d090f0efc93d288caafc3805126b5029613c061d551e6802ac16a589",
       "size": 12059
     },
     "flasho-multitechBacnet-definition.json": {
-      "sha256": "d1cdf4fcce0774e67f0ee4ac181e7bcf2d24f3a3b8548b18cf71b71877d5c8d5",
-      "size": 1739
+      "sha256": "acfe48656976c8b6d957e861db98b4b778fe8f1def3c5b21f8bcdb28433e60be",
+      "size": 1740
     },
     "main.js": {
-      "sha256": "52fa8939443cf0be84081f5bc4135b99ccce626faa7ffb4a8733925b2de62163",
-      "size": 45034
+      "sha256": "ab60e965eeb47ca4dac86e6a49d67d43ed938c7d20542b4e0b7f1f6b286185f8",
+      "size": 45137
     },
     "metadata.json": {
-      "sha256": "aaf17f108084547091ab44862b2a83070b32bdbc74e706c4e9abaed6a5cd0873",
-      "size": 389
+      "sha256": "9ca6792cb73c8b3083568400e04d34c32abcc6b79727249eb5841da764eefaaa",
+      "size": 390
     },
     "uplink.schema.json": {
       "sha256": "23151bb9c08ec563ada03d196f2e446c791596d8bbbe50e7056ae8ec9a5d08a5",

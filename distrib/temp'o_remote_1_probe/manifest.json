@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "temp'o remote 1 probe",
-  "version": "1.1.9",
+  "version": "1.1.10",
   "description": "Driver for Temp'o remote 1 probe sensor",
   "entrypoint": "main.js",
   "codecApi": {
@@ -10,29 +10,29 @@
   },
   "source": {
     "repository": "https://github.com/Watteco/Codec-API-LoRaWAN",
-    "commit": "dba2a8bb2fb4ce113739c55b1a4d3de47cbb3ccb",
+    "commit": "6dca411f14878f3b665181072b4e83f4ab1443fb",
     "path": "devices/temp'o_remote_1_probe"
   },
   "artifacts": {
     "examples.json": {
-      "sha256": "267ef1a91c55a012248ad8ae292bcd080f40f63d663c127558afe7a3ee185e2f",
-      "size": 5994
+      "sha256": "636ec69805426f6bec19c5e4f2aed838fe94f94fe00d15465d55278a2bbcd9b8",
+      "size": 5748
     },
     "main.js": {
-      "sha256": "5dd57765799a601145049be115e3da0b28f3d47dcd45a7bd0781631591a0e3f1",
-      "size": 45036
+      "sha256": "e458f95699149c4dee9c6d078e9d32d031a387267093b44edda84cc1a8a106cf",
+      "size": 45139
     },
     "metadata.json": {
-      "sha256": "b5d42d9734260273a31cf984082fde170dfe40189c0008960707ecc26a51c0f9",
-      "size": 417
+      "sha256": "a831d4247aa6f68cf741af41f500b3fec212c47745b1688db2301fdcbb3cedf0",
+      "size": 418
     },
     "tempo_remote_1_probe-milesight-object-mapping.json": {
       "sha256": "39d38647c1e99d94b3be7c2baf6ce8f24c548853c1bf97e769140fdacb9f8cd8",
       "size": 9132
     },
     "tempo_remote_1_probe-multitechBacnet-definition.json": {
-      "sha256": "622e24e6ae1ae09fe1f454a390f944a82e794f67e9d8d418d5e81706116acfb4",
-      "size": 1448
+      "sha256": "2f2503291c13541562351e5f68e8f4fd81d15ab65fb1ba8e49fe8fbdb8428e7d",
+      "size": 1449
     },
     "uplink.schema.json": {
       "sha256": "23151bb9c08ec563ada03d196f2e446c791596d8bbbe50e7056ae8ec9a5d08a5",

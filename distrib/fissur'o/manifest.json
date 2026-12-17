@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "fissur'o",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Driver for fissur'o sensor",
   "entrypoint": "main.js",
   "codecApi": {
@@ -10,33 +10,33 @@
   },
   "source": {
     "repository": "https://github.com/Watteco/Codec-API-LoRaWAN",
-    "commit": "dba2a8bb2fb4ce113739c55b1a4d3de47cbb3ccb",
+    "commit": "6dca411f14878f3b665181072b4e83f4ab1443fb",
     "path": "devices/fissur'o"
   },
   "artifacts": {
     "examples.json": {
-      "sha256": "0ac5f79e8032de0ae4663b0355caa507b3c594cb1b99d87f9f8efa096453d02e",
-      "size": 7126
+      "sha256": "3aef44c83339c3ee37221410b2f7fb8c8e26eab3a831304f4d666908d705f184",
+      "size": 6837
     },
     "fissuro-milesight-object-mapping.json": {
       "sha256": "0b4bf83de09ecd1fb821b75949607cb1d794ab2a6a5eda6fb138188f78a52519",
       "size": 10298
     },
     "fissuro-multitechBacnet-definition.json": {
-      "sha256": "563220eafb5fb9473f7411419f2a0609dc295b1d1a9642a162df0065e6f448df",
+      "sha256": "ac9a4375c40866d4ebff0ce1908e48c89e9afcf5c2f2b03525e050f40efeae8c",
       "size": 1630
     },
     "main.js": {
-      "sha256": "3c5124cee872adb3a5ff3e0ba0dc82abda19e59e61b3907a25ae225f547e2c12",
-      "size": 45260
+      "sha256": "c9557ebcea60cc356489364929c5a9d1aa815917b78b1fb61c1f7ef9a42e589c",
+      "size": 45362
     },
     "metadata.json": {
-      "sha256": "b26a04393f3f1839d7fd00fc761b152427ddfb521cd0b8680afddeaaaf2e6f1f",
+      "sha256": "dc51767f755326744a5f7302d45b9e73a8b9ca7728779f5c4a1bd65a1be0d34c",
       "size": 387
     },
     "uplink.schema.json": {
-      "sha256": "23151bb9c08ec563ada03d196f2e446c791596d8bbbe50e7056ae8ec9a5d08a5",
-      "size": 780
+      "sha256": "e488a653cbb04d12e50ef6939813e7ba3fef6daa826190cd424f1bb29ffd4034",
+      "size": 751
     }
   }
 }

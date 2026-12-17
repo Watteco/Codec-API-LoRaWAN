@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "modbus_no_header",
-  "version": "1.1.2",
+  "version": "1.1.3",
   "description": "Driver for Modbus sensor without endpoint headers",
   "entrypoint": "main.js",
   "codecApi": {
@@ -10,20 +10,20 @@
   },
   "source": {
     "repository": "https://github.com/Watteco/Codec-API-LoRaWAN",
-    "commit": "dba2a8bb2fb4ce113739c55b1a4d3de47cbb3ccb",
+    "commit": "6dca411f14878f3b665181072b4e83f4ab1443fb",
     "path": "devices/modbus_no_header"
   },
   "artifacts": {
     "examples.json": {
-      "sha256": "dee40bb6294df178c379c0142832e665e431af712d327878f7f98fbf394e16fa",
-      "size": 679
+      "sha256": "d44c8b89bae4d16df98097b23a77bd7640bdcaac8492501cb1372992cceca20e",
+      "size": 660
     },
     "main.js": {
-      "sha256": "6dadd6ef7dc5c2aeff7f917afc98de16e0e055fa2d9bdf37ff295301f7914fcd",
-      "size": 45402
+      "sha256": "eec5cc4daf1e608b3bfffa4af79d17b87e386749510cbd37e28752824697dbfd",
+      "size": 45491
     },
     "metadata.json": {
-      "sha256": "28651448ee498ab7e17266e4fd4c059fc291e5891bcd69e865f66d43221ba7b4",
+      "sha256": "d520ef403c15c842c07d391d2d20bf649088890d5fe551bccaf50ce32366fe53",
       "size": 407
     },
     "modbus_no_header-milesight-object-mapping.json": {
@@ -31,12 +31,12 @@
       "size": 3375
     },
     "modbus_no_header-multitechBacnet-definition.json": {
-      "sha256": "f0893a77b22615f078db91de0db77ee73f739c35a02a74b0e9af335ae867a2e3",
+      "sha256": "28b7a4644f6fa13652563f472f2f95fade96adc009ce403eeb76c460559ebac0",
       "size": 658
     },
     "uplink.schema.json": {
-      "sha256": "d0756e137576c82bfcdbc7a0ad136087584d656c67169517740ed2b2f1b2f558",
-      "size": 239
+      "sha256": "41cae30cd88847f5ea3b1f73342039fb0c209d5ac0fe610313a886f9a0bcc316",
+      "size": 232
     }
   }
 }

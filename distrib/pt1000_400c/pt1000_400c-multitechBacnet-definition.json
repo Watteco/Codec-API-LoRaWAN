@@ -1,5 +1,5 @@
 {
-  "description": "Watteco pt1000_400c v1.1.2",
+  "description": "Watteco pt1000_400c v1.1.3",
   "properties": {
     "sendHexFrame": {
       "type": "string",

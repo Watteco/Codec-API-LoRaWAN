@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "pulse sens'o atex",
-  "version": "1.1.9",
+  "version": "1.1.10",
   "description": "Driver for pulse sens'o atex sensor",
   "entrypoint": "main.js",
   "codecApi": {
@@ -10,29 +10,29 @@
   },
   "source": {
     "repository": "https://github.com/Watteco/Codec-API-LoRaWAN",
-    "commit": "dba2a8bb2fb4ce113739c55b1a4d3de47cbb3ccb",
+    "commit": "6dca411f14878f3b665181072b4e83f4ab1443fb",
     "path": "devices/pulse_sens'o_atex"
   },
   "artifacts": {
     "examples.json": {
-      "sha256": "becdc0e51c25abcd3daec6493e5b9878db168126704ee81cc770a5ff2b716127",
-      "size": 9056
+      "sha256": "25a292b261d8fab246bf8bbf58baab053c167897dde0ae2bf56481e344cdcfef",
+      "size": 8695
     },
     "main.js": {
-      "sha256": "cf53aac0097779a9b1f9f24a9d504ee84cb7ab3e344b6bc8dbeab834556d6c5a",
-      "size": 45714
+      "sha256": "5ee751162e28a8010f8dc4e8aeee0e44ea37309ca91660f05206523b5c2cb625",
+      "size": 45817
     },
     "metadata.json": {
-      "sha256": "f6ff07bd1868db56488ca4d79194daf9a2aed81ea04c977cedbdd6c5c399f26e",
-      "size": 409
+      "sha256": "09be4313872271df47552c3c55dc304f880cf3cacc003754dba41c9f0fd9ec71",
+      "size": 410
     },
     "pulse_senso_atex-milesight-object-mapping.json": {
       "sha256": "7444f8e3e47f78643285bdafbfcfa23d669b0ac5986848ea041827809398f112",
       "size": 14511
     },
     "pulse_senso_atex-multitechBacnet-definition.json": {
-      "sha256": "53bf876f188d242588bf6bfbe4149470dfb028780e4941eab75801fe56fad970",
-      "size": 1955
+      "sha256": "5b4faa3903c9aa752cd43c6b205594536e5eb1da5b63976a18557564f39875a0",
+      "size": 1956
     },
     "uplink.schema.json": {
       "sha256": "23151bb9c08ec563ada03d196f2e446c791596d8bbbe50e7056ae8ec9a5d08a5",
