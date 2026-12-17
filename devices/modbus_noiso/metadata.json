@@ -1,0 +1,16 @@
+{
+  "name": "modbus_noiso",
+  "version": "1.1.11",
+  "main": "main.js",
+  "description": "Driver for the Modbus Nois'O sensor with a RENKE noise probe",
+  "codecId": "0006",
+  "sourceUrl": "https://github.com/Watteco/Codec-API-LoRaWAN/tree/main/devices/modbus_noiso",
+  "vendorId": "0128",
+  "specVersion": "1.0.0",
+  "codec": {
+    "encodeDownlink": true,
+    "decodeDownlink": false,
+    "examples": true,
+    "jsonSchemas": true
+  }
+}

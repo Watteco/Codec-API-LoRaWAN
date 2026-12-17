@@ -17,6 +17,7 @@ intenso;{mId: intenso};;;;;;;;;;;;
 ino;{mId: ino};;;;;;;;;;;;
 levo;{mId: levo};;;;;;;;;;;;
 modbus;{mId: modbus};;;;;;;;;;;;
+modbus-noiso;{mId: modbus-noiso};;;;;;;;;;;;
 monito;{mId: monito};;;;;;;;;;;;
 moveo;{mId: moveo};;;;;;;;;;;;
 moveo-lite;{mId: moveo-lite};;;;;;;;;;;;
@@ -203,6 +204,7 @@ negative_reactive_power_a;Negative reactive power phase A;0;number;R;UINT32;0;VA
 negative_reactive_power_abc;Total negative reactive power;0;number;R;UINT32;0;VAr;1;0;4294967295;triphaso, triphaso-kwh;Total negative reactive power across all phases;;159
 negative_reactive_power_b;Negative reactive power phase B;0;number;R;UINT32;0;VAr;1;0;4294967295;triphaso, triphaso-kwh;Negative reactive power on phase B;;160
 negative_reactive_power_c;Negative reactive power phase C;0;number;R;UINT32;0;VAr;1;0;4294967295;triphaso, triphaso-kwh;Negative reactive power on phase C;;161
+noise;Noise level;0;number;R;FLOAT;1;dB;0,1;0;6553,5;modbus-noiso;RENKE noise level;;279
 OCC;OCC;false;boolean;R;BOOL;;;;;;moveo-lite;OCC measurement value;;162
 occupancy;Occupancy detection;false;boolean;R;BOOL;;;;;;inclino, moveo, moveo-lite, vaqao-lite, vaqao-plus-lite, vaqao-plus, vaqao;Occupancy detection state;;163
 open;Open state;false;boolean;R;BOOL;;;;;;closo;Open state of contact sensor;;164

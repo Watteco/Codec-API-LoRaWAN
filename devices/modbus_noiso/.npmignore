@@ -1,0 +1,7 @@
+node_modules/
+coverage/
+modbus_noiso.js
+decode_uplink_wrapper.js
+driver-examples.spec.js
+driver-build-examples.spec.js
+webpack.config.js
