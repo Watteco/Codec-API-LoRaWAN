@@ -1,7 +1,7 @@
 driver.decodeUplinkInter = driver.decodeUplink;
 
 driver.decodeUplink = function (input) {
-    var output = driver.decodeUplinkInter(input);
+    var output = driver.decodeUplinkInter.apply(driver, arguments);
 
     if (output.errors) {
         return output;

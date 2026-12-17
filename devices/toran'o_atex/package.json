@@ -1,6 +1,6 @@
 {
   "name": "watteco-toran_o_atex",
-  "version": "1.1.9",
+  "version": "1.1.10",
   "description": "Driver for toran'o_atex sensor",
   "main": "main.js",
   "scripts": {
