@@ -23,8 +23,9 @@ driver.decodeUplink = function (input, optBatchParams, optEndpointCorresponder, 
     }
 
     var slaveId = readModbusField("modbus_slaveID");
-    if (readModbusField("modbus_fnctID") !== 3 || readModbusField("modbus_datasize") !== 2 || !Number.isInteger(slaveId) ||
-        slaveId < 1 || slaveId > 254 || !/^[0-9a-f]{4}$/i.test(payload)) {
+    if (readModbusField("modbus_fnctID") !== 3 || readModbusField("modbus_datasize") !== 2 ||
+        typeof slaveId !== "number" || slaveId % 1 !== 0 || slaveId < 1 || slaveId > 254 ||
+        !/^[0-9a-f]{4}$/i.test(payload)) {
         output.warnings = output.warnings.concat("Unrecognized Modbus noise response");
         return output;
     }

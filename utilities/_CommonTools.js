@@ -8,8 +8,8 @@ const deasync = require("deasync"); // To force sync execution of Webpack
 const DEFAULT_DECODE_UPLINK_WRAPPER = `
 
 driver.decodeUplinkInter = driver.decodeUplink;
-driver.decodeUplink = function (input) {
-    var output = driver.decodeUplinkInter.apply(driver, arguments);
+driver.decodeUplink = function (input, optBatchParams, optEndpointCorresponder, optUnits) {
+    var output = driver.decodeUplinkInter(input, optBatchParams, optEndpointCorresponder, optUnits);
 
     if (output.errors) {
         return output;

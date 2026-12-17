@@ -126,8 +126,8 @@ function decodeMultiLayerLeaf(input, decoded) {
     return { data: data, warnings: warnings };
 }
 
-driver.decodeUplink = function (input) {
-    var output = driver.decodeUplinkInter.apply(driver, arguments);
+driver.decodeUplink = function (input, optBatchParams, optEndpointCorresponder, optUnits) {
+    var output = driver.decodeUplinkInter(input, optBatchParams, optEndpointCorresponder, optUnits);
 
     if (output.errors) return output;
     if (!output.data) {
